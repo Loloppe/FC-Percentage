@@ -146,6 +146,6 @@ namespace FCPercentage.FCPCore
 		private int MissedCenterDistanceCutScore(CutScoreBuffer cutScoreBuffer) => cutScoreBuffer.noteScoreDefinition.maxCenterDistanceCutScore - cutScoreBuffer.centerDistanceCutScore;
 
 		private bool IsBomb(ScoringElement scoringElement) => IsBomb(scoringElement.noteData);
-		private bool IsBomb(NoteData noteData) => noteData.gameplayType == GameplayType.Bomb;
+		private bool IsBomb(NoteData noteData) => noteData.gameplayType == NoteData.GameplayType.Bomb;
 	}
 }

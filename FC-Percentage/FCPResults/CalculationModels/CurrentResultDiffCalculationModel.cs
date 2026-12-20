@@ -17,7 +17,7 @@ namespace FCPercentage.FCPResults.CalculationModels
 		public override int TotalScoreDiff => TotalScore - ActualScore;
 
 		private double ActualPercentage => CalculatePercentage(ActualScore, scoreManager.MaxScoreTotal);
-		private int ActualScore => levelCompletionResults != null ? levelCompletionResults.modifiedScore : 0;
+		private int ActualScore => levelCompletionResults != null ? levelCompletionResults.score.modified : 0;
 
 		public override bool HasValidResult() => ActualScore > 0;
 	}

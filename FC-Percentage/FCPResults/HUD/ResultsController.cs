@@ -71,7 +71,7 @@ namespace FCPercentage.FCPResults.HUD
 
 			if (levelCompletionResults != null)
 			{
-				scoreManager.NotifyOfSongEnded(levelCompletionResults.modifiedScore);
+				scoreManager.NotifyOfSongEnded(levelCompletionResults.score.modified);
 				ParseAllBSML();
 
 				if (levelCompletionResults.levelEndStateType == global::LevelCompletionResults.LevelEndStateType.Cleared)
